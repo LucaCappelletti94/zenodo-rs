@@ -24,7 +24,7 @@ jobs:
           persist-credentials: false
 
       # The settings match .echoes.toml, which local runs read.
-      - uses: LucaCappelletti94/cargo-echoes@9d3e3917cbfde54b75a50204df645e33d8274b59 # v1.11.0
+      - uses: LucaCappelletti94/cargo-echoes@0f930e4bf8ca4c12e4606cd5dd582e5d767b26d0 # v1.12.1
         with:
           version: 0.12.0
           threshold: 2
